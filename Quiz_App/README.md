@@ -36,18 +36,6 @@ If Flutter is installed, open a terminal in this project folder and run:
 flutter pub get
 flutter run
 ```
-
-## Project structure
-
-```text
-InternCircle_Project_05_Quiz_App/
-├── lib/
-│   └── main.dart
-├── README.md
-├── pubspec.yaml
-└── .gitignore
-```
-
 ## Validation checklist
 
 - [x] Ten questions with four options and a correct answer index
